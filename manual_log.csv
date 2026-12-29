@@ -1,0 +1,16 @@
+run,switch,time_sec,errors,note
+1,SW-ACCESS-01,308,1,Cau hinh bi loi - lam lai
+1,SW-ACCESS-02,145,0,Khong co loi
+1,SW-ACCESS-03,119,0,Khong co loi
+2,SW-ACCESS-01,167,1,Ghi nham ten VLAN - lam lai
+2,SW-ACCESS-02,140,0,Khong co loi
+2,SW-ACCESS-03,146,0,Khong co loi
+3,SW-ACCESS-01,135,0,Khong co loi
+3,SW-ACCESS-02,127,0,Khong co loi
+3,SW-ACCESS-03,147,0,Khong co loi
+4,SW-ACCESS-01,115,0,Khong co loi
+4,SW-ACCESS-02,132,0,Khong co loi
+4,SW-ACCESS-03,123,0,Khong co loi
+5,SW-ACCESS-01,129,0,Khong co loi
+5,SW-ACCESS-02,114,0,Khong co loi
+5,SW-ACCESS-03,125,0,Khong co loi

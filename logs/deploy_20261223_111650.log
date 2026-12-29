@@ -1,0 +1,35 @@
+2026-12-23 11:16:50 | INFO    | === BẮT ĐẦU TRIỂN KHAI TỰ ĐỘNG CHO N = 4 SWITCH ===
+2026-12-23 11:16:50 | INFO    | [SW-ACCESS-01] Đang kết nối SSH tới 192.168.100.11...
+2026-12-23 11:16:50 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-23 11:16:50 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-23 11:16:50 | INFO    | Authentication (password) successful!
+2026-12-23 11:16:50 | INFO    | [SW-ACCESS-01] Kết nối thành công (0.335s)
+2026-12-23 11:16:51 | INFO    | [SW-ACCESS-01] Đã sao lưu running-config -> backups/SW-ACCESS-01_20261223_111650.cfg (0.646s)
+2026-12-23 11:16:53 | INFO    | [SW-ACCESS-01] Đã đẩy 16 lệnh & lưu NVRAM (2.490s) | Lỗi cú pháp: 0
+2026-12-23 11:16:54 | INFO    | [SW-ACCESS-01] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.113s)
+2026-12-23 11:16:54 | INFO    | [SW-ACCESS-02] Đang kết nối SSH tới 192.168.100.12...
+2026-12-23 11:16:54 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-23 11:16:54 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-23 11:16:54 | INFO    | Authentication (password) successful!
+2026-12-23 11:16:54 | INFO    | [SW-ACCESS-02] Kết nối thành công (0.342s)
+2026-12-23 11:16:55 | INFO    | [SW-ACCESS-02] Đã sao lưu running-config -> backups/SW-ACCESS-02_20261223_111650.cfg (0.671s)
+2026-12-23 11:16:57 | INFO    | [SW-ACCESS-02] Đã đẩy 16 lệnh & lưu NVRAM (2.441s) | Lỗi cú pháp: 0
+2026-12-23 11:16:57 | INFO    | [SW-ACCESS-02] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.113s)
+2026-12-23 11:16:57 | INFO    | [SW-ACCESS-03] Đang kết nối SSH tới 192.168.100.13...
+2026-12-23 11:16:57 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-23 11:16:57 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-23 11:16:57 | INFO    | Authentication (password) successful!
+2026-12-23 11:16:57 | INFO    | [SW-ACCESS-03] Kết nối thành công (0.355s)
+2026-12-23 11:16:58 | INFO    | [SW-ACCESS-03] Đã sao lưu running-config -> backups/SW-ACCESS-03_20261223_111650.cfg (0.647s)
+2026-12-23 11:17:01 | INFO    | [SW-ACCESS-03] Đã đẩy 16 lệnh & lưu NVRAM (2.447s) | Lỗi cú pháp: 0
+2026-12-23 11:17:01 | INFO    | [SW-ACCESS-03] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.113s)
+2026-12-23 11:17:01 | INFO    | [SW-ACCESS-04] Đang kết nối SSH tới 192.168.100.14...
+2026-12-23 11:17:01 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-23 11:17:01 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-23 11:17:01 | INFO    | Authentication (password) successful!
+2026-12-23 11:17:02 | INFO    | [SW-ACCESS-04] Kết nối thành công (0.928s)
+2026-12-23 11:17:02 | INFO    | [SW-ACCESS-04] Đã sao lưu running-config -> backups/SW-ACCESS-04_20261223_111650.cfg (0.667s)
+2026-12-23 11:17:06 | INFO    | [SW-ACCESS-04] Đã đẩy 16 lệnh & lưu NVRAM (3.348s) | Lỗi cú pháp: 0
+2026-12-23 11:17:06 | INFO    | [SW-ACCESS-04] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.113s)
+2026-12-23 11:17:06 | INFO    | === HOÀN TẤT: 4/4 SWITCH PASS | TỔNG THỜI GIAN T_total = 15.8286s ===
+2026-12-23 11:17:06 | INFO    | Đã lưu dữ liệu đo thời gian vào benchmark.csv

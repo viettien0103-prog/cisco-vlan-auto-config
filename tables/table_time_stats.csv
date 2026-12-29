@@ -1,0 +1,4 @@
+N,manual_n,manual_mean,manual_std,manual_min,manual_max,auto_n,auto_mean,auto_std,auto_min,auto_max,speedup,speedup_manual_runs3to5
+1,5,170.8,79.027,115,308,10,4.267,0.064,4.214,4.424,40.025,29.604
+2,5,302.4,87.936,243,453,10,8.639,0.113,8.537,8.902,35.003,29.015
+3,5,434.4,84.382,368,572,10,13.092,0.16,12.937,13.392,33.181,29.204

@@ -1,0 +1,29 @@
+2026-12-23 11:23:06 | INFO    | === BẮT ĐẦU TRIỂN KHAI TỰ ĐỘNG CHO N = 4 SWITCH ===
+2026-12-23 11:23:06 | INFO    | [SW-ACCESS-01] Đang kết nối SSH tới 192.168.100.11...
+2026-12-23 11:23:06 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-23 11:23:06 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-23 11:23:06 | INFO    | Authentication (password) successful!
+2026-12-23 11:23:06 | INFO    | [SW-ACCESS-01] Kết nối thành công (0.326s)
+2026-12-23 11:23:07 | INFO    | [SW-ACCESS-01] Đã sao lưu running-config -> backups/SW-ACCESS-01_20261223_112306.cfg (0.620s)
+2026-12-23 11:23:09 | INFO    | [SW-ACCESS-01] Đã đẩy 16 lệnh & lưu NVRAM (2.463s) | Lỗi cú pháp: 0
+2026-12-23 11:23:09 | INFO    | [SW-ACCESS-01] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.103s)
+2026-12-23 11:23:09 | INFO    | [SW-ACCESS-02] Đang kết nối SSH tới 192.168.100.12...
+2026-12-23 11:23:09 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-23 11:23:10 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-23 11:23:10 | INFO    | Authentication (password) successful!
+2026-12-23 11:23:10 | INFO    | [SW-ACCESS-02] Kết nối thành công (0.333s)
+2026-12-23 11:23:10 | INFO    | [SW-ACCESS-02] Đã sao lưu running-config -> backups/SW-ACCESS-02_20261223_112306.cfg (0.645s)
+2026-12-23 11:23:13 | INFO    | [SW-ACCESS-02] Đã đẩy 16 lệnh & lưu NVRAM (2.438s) | Lỗi cú pháp: 0
+2026-12-23 11:23:13 | INFO    | [SW-ACCESS-02] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.113s)
+2026-12-23 11:23:13 | INFO    | [SW-ACCESS-03] Đang kết nối SSH tới 192.168.100.13...
+2026-12-23 11:23:13 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-23 11:23:13 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-23 11:23:13 | INFO    | Authentication (password) successful!
+2026-12-23 11:23:13 | INFO    | [SW-ACCESS-03] Kết nối thành công (0.357s)
+2026-12-23 11:23:14 | INFO    | [SW-ACCESS-03] Đã sao lưu running-config -> backups/SW-ACCESS-03_20261223_112306.cfg (0.655s)
+2026-12-23 11:23:16 | INFO    | [SW-ACCESS-03] Đã đẩy 16 lệnh & lưu NVRAM (2.462s) | Lỗi cú pháp: 0
+2026-12-23 11:23:17 | INFO    | [SW-ACCESS-03] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.114s)
+2026-12-23 11:23:17 | INFO    | [SW-ACCESS-04] Đang kết nối SSH tới 192.168.100.14...
+2026-12-23 11:23:27 | ERROR   | [SW-ACCESS-04] FAIL: Lỗi Timeout (Switch tắt hoặc mất kết nối mạng) trên 192.168.100.14
+2026-12-23 11:23:27 | INFO    | === HOÀN TẤT: 3/4 SWITCH PASS | TỔNG THỜI GIAN T_total = 20.6681s ===
+2026-12-23 11:23:27 | INFO    | Đã lưu dữ liệu đo thời gian vào benchmark.csv

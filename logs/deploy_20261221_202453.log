@@ -1,0 +1,4 @@
+2026-12-21 20:24:53 | CRITICAL | LỖI ĐỊNH DẠNG YAML: Không thể đọc switches.yaml -> while parsing a block collection
+  in "switches.yaml", line 14, column 7
+expected <block end>, but found '?'
+  in "switches.yaml", line 15, column 7

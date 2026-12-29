@@ -1,0 +1,67 @@
+switches:
+  - name: SW-ACCESS-01
+    device_type: cisco_ios
+    host: 192.168.100.11
+    username: admin
+    password: cisco123
+    secret: cisco123
+    vlans:
+      - id: 10
+        name: KE_TOAN
+      - id: 20
+        name: KY_THUAT
+    access_ports:
+      - interface: GigabitEthernet0/2
+        vlan: 10
+      - interface: GigabitEthernet0/3
+        vlan: 20
+
+  - name: SW-ACCESS-02
+    device_type: cisco_ios
+    host: 192.168.100.12
+    username: admin
+    password: cisco123
+    secret: cisco123
+    vlans:
+      - id: 10
+        name: KE_TOAN
+      - id: 20
+        name: KY_THUAT
+    access_ports:
+      - interface: GigabitEthernet0/2
+        vlan: 10
+      - interface: GigabitEthernet0/3
+        vlan: 20
+
+  - name: SW-ACCESS-03
+    device_type: cisco_ios
+    host: 192.168.100.13
+    username: admin
+    password: cisco123
+    secret: cisco123
+    vlans:
+      - id: 10
+        name: KE_TOAN
+      - id: 20
+        name: KY_THUAT
+    access_ports:
+      - interface: GigabitEthernet0/1
+        vlan: 10
+      - interface: GigabitEthernet0/2
+        vlan: 20
+  - name: SW-ACCESS-04
+    device_type: cisco_ios
+    host: 192.168.100.14
+    username: admin
+    password: cisco123
+    secret: cisco123
+    vlans:
+      - id: 10
+        name: KE_TOAN
+      - id: 20
+        name: KY_THUAT
+    access_ports:
+      - interface: GigabitEthernet0/1
+        vlan: 10
+      - interface: GigabitEthernet0/2
+        vlan: 20

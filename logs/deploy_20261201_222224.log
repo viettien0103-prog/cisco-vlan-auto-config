@@ -1,0 +1,37 @@
+2026-12-01 22:22:24 | INFO    | === BẮT ĐẦU TRIỂN KHAI TỰ ĐỘNG CHO N = 3 SWITCH ===
+2026-12-01 22:22:24 | INFO    | [SW-ACCESS-01] Đang kết nối SSH tới 192.168.100.11...
+2026-12-01 22:22:24 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-01 22:22:24 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-01 22:22:24 | INFO    | Authentication (password) successful!
+2026-12-01 22:22:24 | INFO    | [SW-ACCESS-01] Kết nối thành công (0.380s)
+2026-12-01 22:22:25 | INFO    | [SW-ACCESS-01] Đã sao lưu running-config -> backups/SW-ACCESS-01_20261201_222224.cfg (0.672s)
+2026-12-01 22:22:28 | INFO    | [SW-ACCESS-01] Đã đẩy 16 lệnh & lưu NVRAM (2.558s) | Lỗi cú pháp: 0
+2026-12-01 22:22:28 | INFO    | [SW-ACCESS-01] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.103s)
+2026-12-01 22:22:28 | INFO    | [SW-ACCESS-02] Đang kết nối SSH tới 192.168.100.12...
+2026-12-01 22:22:28 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-01 22:22:28 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-01 22:22:28 | INFO    | Authentication (password) successful!
+2026-12-01 22:22:28 | INFO    | [SW-ACCESS-02] Kết nối thành công (0.346s)
+2026-12-01 22:22:29 | INFO    | [SW-ACCESS-02] Đã sao lưu running-config -> backups/SW-ACCESS-02_20261201_222224.cfg (0.706s)
+2026-12-01 22:22:31 | INFO    | [SW-ACCESS-02] Đã đẩy 16 lệnh & lưu NVRAM (2.641s) | Lỗi cú pháp: 0
+2026-12-01 22:22:31 | INFO    | [SW-ACCESS-02] POST-CHECK: PASS (Khớp 4/4 mục YAML) (0.114s)
+2026-12-01 22:22:31 | INFO    | [SW-ACCESS-03] Đang kết nối SSH tới 192.168.100.13...
+2026-12-01 22:22:31 | INFO    | Connected (version 2.0, client Cisco-1.25)
+2026-12-01 22:22:32 | INFO    | Auth banner: b'\r\nIOSv - Cisco Systems Confidential -\r\n\r\nSupplemental End User License Restrictions\r\n\r\nThis IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.\r\n\r\nBy using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.\r\n'
+2026-12-01 22:22:32 | INFO    | Authentication (password) successful!
+2026-12-01 22:22:32 | INFO    | [SW-ACCESS-03] Kết nối thành công (0.367s)
+2026-12-01 22:22:32 | INFO    | [SW-ACCESS-03] Đã sao lưu running-config -> backups/SW-ACCESS-03_20261201_222224.cfg (0.645s)
+2026-12-01 22:22:48 | ERROR   | [SW-ACCESS-03] FAIL: Lỗi ngoại lệ: 
+
+Pattern not detected: '(?:SW\\-ACCESS\\-03.*$|#.*$)' in output.
+
+Things you might try to fix this:
+1. Adjust the regex pattern to better identify the terminating string. Note, in
+many situations the pattern is automatically based on the network device's prompt.
+2. Increase the read_timeout to a larger value.
+
+You can also look at the Netmiko session_log or debug log for more information.
+
+
+2026-12-01 22:22:48 | INFO    | === HOÀN TẤT: 2/3 SWITCH PASS | TỔNG THỜI GIAN T_total = 24.3047s ===
+2026-12-01 22:22:48 | INFO    | Đã lưu dữ liệu đo thời gian vào benchmark.csv
